@@ -30,7 +30,6 @@ services:
     command:
       - start-dev
       - --hostname=https://auth.thiagotolotti.com
-      - --proxy=edge
     ports:
       - "127.0.0.1:8082:8080"
     depends_on:
